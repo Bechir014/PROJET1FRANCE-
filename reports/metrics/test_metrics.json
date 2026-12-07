@@ -1,0 +1,33 @@
+{
+  "selected_model": "xgboost",
+  "selection_metric": "validation_pr_auc",
+  "validation_pr_auc": 0.7461163704381484,
+  "test_metrics": {
+    "threshold": 0.5,
+    "precision": 0.5384615384615384,
+    "recall": 0.8235294117647058,
+    "f1": 0.6511627906976745,
+    "roc_auc": 0.9668584825234442,
+    "pr_auc": 0.8045998912579655,
+    "false_negatives": 12,
+    "confusion_matrix": [
+      [
+        1884,
+        48
+      ],
+      [
+        12,
+        56
+      ]
+    ],
+    "true_negatives": 1884,
+    "false_positives": 48,
+    "true_positives": 56
+  },
+  "split_sizes": {
+    "train": 6000,
+    "validation": 2000,
+    "test": 2000
+  },
+  "random_state": 42
+}
